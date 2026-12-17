@@ -64,16 +64,6 @@ Applied **parallel ensemble architectures** to predict intraday AAPL stock price
 
 ---
 
-##  Let's Connect!
-
-If you're into building intelligent systems, solving global problems, or just love talking code, let’s connect!  
-Feel free to explore my repos, open issues, or reach out:
-
- ubonge07@gmail.com  
- [ubongabasi.netlify.app](https://ubongabasi.netlify.app/)  
- [LinkedIn](https://linkedin.com/in/ubongetim)  
- [My CV (PDF)](https://simplify.jobs/resume/297d3620-8b89-4e76-9430-b8c5e4139921/share)  
-
 ---
 
 
